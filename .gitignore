@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.gguf
+task1/results/
+task2/measurements.csv
+task2/language_measurements.csv
